@@ -27,7 +27,7 @@ one project at a time.
 - ☁️ Cloud computing
 - 🌍 Developer Advocacy
 
-## My 2027 Goals
+## 🎯 My 2027 Goals
 
 - 💻 Build my first full-stack application
 - 🌐 Learn how to develop APIs
