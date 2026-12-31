@@ -1,3 +1,9 @@
+<p align="centre"> 
+  <img src="./orla_github_readme_banner.jpg" width="100%" alt="Orla's GitHub Banner"/>
+</p>
+
+<br/>
+
 # 🌸 Hi, I'm Orla! 👋🏾
 
 🎓 I'm a first-year Computer Science student at 
