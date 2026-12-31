@@ -4,7 +4,7 @@
 
 <br/>
 
-# 🌸 Hi, I'm Orla! 👋🏾
+# 💫 About me 🌸
 
 🎓 I'm a first-year Computer Science student at 
 Maynooth University, exploring programming, 
